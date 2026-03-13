@@ -4,8 +4,8 @@ import os
 from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 
-# Токен бота
-TOKEN = os.getenv("8605826915:AAG9RCjqCWypluX3b0i_V7Kq9GGpW1iyeHc")
+# Токен бота (будет взят из переменных окружения на хостинге)
+TOKEN = os.getenv("BOT_TOKEN")
 
 # Настройка логирования
 logging.basicConfig(level=logging.INFO)
@@ -60,7 +60,7 @@ async def cmd_info(message: types.Message):
 
 # Запуск бота
 async def main():
-    print("Бот запущен!")
+    print("✅ Бот запущен и готов к работе!")
     await dp.start_polling(bot)
 
 if __name__ == "__main__":
